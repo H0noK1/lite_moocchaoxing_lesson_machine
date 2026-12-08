@@ -1,0 +1,89 @@
+﻿==============================
+time      : 2026-12-08 21:34:31
+folder    : C:\Users\16772\Desktop\刷课浏览器
+
+[1] Windows
+  Microsoft Windows NT 10.0.26200.0
+  PSVersion : 5.1.26100.9711
+
+[2] Edge
+  OK   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+  MISS C:\Program Files\Microsoft\Edge\Application\msedge.exe
+  MISS C:\Users\16772\AppData\Local\Microsoft\Edge\Application\msedge.exe
+  PATH not found
+  version : 158.0.4370.61
+
+[3] Python
+  OK   C:\Users\16772\AppData\Local\Programs\Python\Python313\python.exe
+  MISS C:\Users\16772\AppData\Local\Programs\Python\Python312\python.exe
+  MISS C:\Users\16772\AppData\Local\Programs\Python\Python311\python.exe
+  MISS C:\Python313\python.exe
+  PATH C:\Users\16772\AppData\Local\Programs\Python\Python313\python.exe
+  version : Python 3.13.14
+  websocket-client : OK 1.9.2
+  default encoding : utf-8
+
+[4] Files
+  OK   start.bat      126 bytes
+  OK   launch.ps1     3580 bytes
+  OK   daemon.py      13457 bytes
+  OK   stop.bat       126 bytes
+  OK   stop.py        3263 bytes
+  MISS icon.ico
+  profile dir : exists
+
+[5] launch.ps1 encoding
+  non-ASCII bytes : 0
+  has BOM         : False
+  parse           : OK
+
+[6] Port 9222
+  free
+
+[7] Running processes
+  no study-browser edge instance
+  no daemon
+
+[8] Existing logs
+  --- launch.log ---
+    [20:15:35] ----------------------------------------
+    [20:15:35] root = C:\Users\16772\Desktop\刷课浏览器
+    [20:15:35] edge = C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+    [20:15:35] Edge started
+    [20:15:39] daemon started (pyw=C:\Users\16772\AppData\Local\Programs\Python\Python313\pythonw.exe)
+    [20:19:10] ----------------------------------------
+    [20:19:10] root = C:\Users\16772\Desktop\刷课浏览器
+    [20:19:10] edge = C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+    [20:19:10] Edge started
+    [20:19:15] daemon started (pyw=C:\Users\16772\AppData\Local\Programs\Python\Python313\pythonw.exe)
+  --- daemon.log ---
+    [20:17:46] 浏览器没有响应，可能在启动中或已经关闭，等待 ...
+    [20:18:07] 浏览器已关闭，守护退出。下次请用 start.bat 启动
+    [20:19:15] ============================================================
+    [20:19:15] CDP 全驱动守护启动（不依赖扩展）
+    [20:19:15] 已连接 9222
+    [20:19:15] 已把 5 条会话 cookie 改写为 30 天持久（登录态得以保留）
+    [20:19:15] 视频 1375/-1 (0%) paused=True rs=0 章节=1253970410
+    [20:19:15] >>> 点视频 (522,465) size=844x474
+    [20:19:18] 视频 1376/1409 (98%) paused=False rs=4 章节=1253970410
+    [20:19:18] >>> 跳章 -> 1253970446 (4.2 信息经济学概述（二）：不对称信息) 坐标(1087,271)
+    [20:19:31] 浏览器没有响应，可能在启动中或已经关闭，等待 ...
+    [20:19:43] 浏览器已关闭，守护退出。下次请用 start.bat 启动
+
+[9] Live launch test
+  starting launch.ps1 directly, capturing errors...
+  (no console output)
+  after 6s:
+    9222 LISTENING
+    msedge PID 33844
+    msedge PID 38348
+    msedge PID 19592
+    msedge PID 41696
+    msedge PID 48004
+    msedge PID 33436
+    msedge PID 40244
+    msedge PID 41532
+    msedge PID 43372
+
+==============================
+CHECK END
