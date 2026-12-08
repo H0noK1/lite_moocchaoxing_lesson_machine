@@ -113,7 +113,6 @@ Windows 系统。Microsoft Edge，Windows 基本自带。Python 3，缺了会降
 | `click_gap` | 2.5 | 同一位置最短点击间隔，单位秒 |
 | `jump_gap` | 5.0 | 两次跳章最短间隔，单位秒 |
 | `poll` | 2.0 | 检查间隔，单位秒 |
-| `COOKIE_DAYS` | 30 | 登录信息保留天数 |
 
 改完保存，重启 `start.bat` 生效。
 
